@@ -28,11 +28,13 @@ def F(sid, cap, legend=None, **kw):
         legend = [k['label'] for k in MARKS.get(sid, {}).get('marks', [])] or None
     return fig(sid, cap, legend, **kw)
 K = lambda t: '<div class="k1">' + t + '</div>'
+KW = lambda t: '<div class="k2">' + t + '</div>'   # 첫 칸 최소 170px(화면 768px 이상 · 인쇄)
 BR = lambda t: '<div class="brk">' + t + '</div>'
 EXTRA_CSS = """<style>
 #fig-s07_card{max-width:420px}
 #fig-s13_install_bar{max-width:640px}
 .k1 td:first-child,.k1 th:first-child{white-space:nowrap}
+@media print,screen and (min-width:768px){.k1m td:first-child,.k1m th:first-child{white-space:nowrap}.k2 td:first-child{min-width:170px}}
 .lawt td,.lawt th{word-break:keep-all}.lawt td:nth-child(2){white-space:nowrap}.lawt td:first-child{min-width:9em}
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
 @media (max-width:760px){.tri{grid-template-columns:1fr}}
@@ -64,7 +66,7 @@ S_ = []
 S_.append(f"""{EXTRA_CSS}<section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
 <p class="lead">{APP}은 내진설계 의무대상 판정 · 건축물 설계하중 · 단지 우수·오수 배관 · 옹벽 안전성 검토 · N값 지내력 환산까지 <b>MANMIN 구조 · 토목 계산서 {len(TOOLS)}종의 진입 화면</b>입니다. 포털은 계산하지 않습니다. 카드를 눌러 계산서로 들어가고, 계산서마다 적용한 근거 법령과 설계기준(KDS)을 한 화면에서 확인합니다.</p>
 {K(T([
- ['대상 프로그램', f'{APP} <b>v{APPVER}</b>(화면 하단 표기 Ver {APPVER2})'],
+ ['대상 프로그램', f'{APP} <b>v1.0.26</b>(화면 하단 표기 Ver {APPVER2})'],
  ['접속 주소', f'<a href="{APP_URL}" target="_blank" rel="noopener">manminkim-eng.github.io/struct-civil-portal</a>'],
  ['매뉴얼 판', f'<b>{VER}</b> · {DATE} · 작성 김만민 건축사(㈜대성건축사사무소)'],
  ['내려받기', f'<a href="{PDF}" download>PDF(A4)</a> · <a href="../index.html">포털 열기</a>'],
@@ -136,7 +138,7 @@ S_.append(f"""<section class="ch" id="ch3"><h2><span class="n">03</span>화면�
 </section>""")
 S_.append(f"""<section class="ch" id="ch4"><h2><span class="n">04</span>근거 해설</h2>
 <h3 id="s4-1">4-1. 근거 체계</h3>
-<div class="lawt">{BR(T(law_rows, ['법령 · 기준', '구분', '현행', '관련 조문 · 코드', '적용 도구']))}</div>
+<div class="lawt">{BR(KW(T(law_rows, ['법령 · 기준', '구분', '현행', '관련 조문 · 코드', '적용 도구'])))}</div>
 <h3 id="s4-2">4-2. KDS 확인과 구조 검토</h3>
 {K(T([
  ['KDS 코드', 'KDS(국가건설기준 설계기준)는 국가법령정보가 아니라 국가건설기준센터(kcsc.re.kr)에서 고시 · 개정됩니다. 포털은 코드와 명칭만 적고 개정 연도 · 고시 번호는 각 계산서 표기를 따릅니다'],
@@ -167,7 +169,7 @@ S_.append(f"""<section class="ch" id="ch5"><h2><span class="n">05</span>문제 �
 S_.append(f"""<section class="ch" id="ch6"><h2><span class="n">부록</span></h2>
 <h3 id="a1">A1. 버전 변경 내역</h3>
 {K(T([
- [f'Ver {APPVER} · 매뉴얼 {VER} 보완 ({DATE})', '휴대전화 화면(폭 640px 이하)에서 근거표를 법령별 카드로 — 구분 · 시행일 한 줄, 조문 칩, 적용 도구 번호 단추(누르면 그 계산서) · 3-7 설명 · 휴대전화 근거표 화면 재촬영 · 표 글자 · 법령 데이터 변경 없음'],
+ [f'Ver 1.0.25 · 매뉴얼 {VER} 보완 ({DATE})', '휴대전화 화면(폭 640px 이하)에서 근거표를 법령별 카드로 — 구분 · 시행일 한 줄, 조문 칩, 적용 도구 번호 단추(누르면 그 계산서) · 3-7 설명 · 휴대전화 근거표 화면 재촬영 · 표 글자 · 법령 데이터 변경 없음'],
  ['Ver 1.0.23 · 매뉴얼 Ver-1.2 (2026-11-25)', f'카드 판 현행화 — 5장 모두 Ver 6.1(52 N값 지내력 Ver 1.1 → {TV["52"]}) · 3-3 「Ver 6.x」 · 근거표 대조 {CHECKED}(건축법 · 시행령 2026-11-12 시행 · 제48조의2 · 제60조 내진등급 병기 · 시설물안전법 시행령 제4조(시설물의 종류) · KDS 11 50 05 「(일반설계법)」) · 0장 대상 프로그램 판 · 4-2 내진등급 행 · 3-8 설치 이름(manifest {len(TOOLS)}종) · 화면 캡처 14장 재촬영 · PDF 다시 만듦'],
  ['Ver 1.0.15 ~ 1.0.22 (2026-11-11 ~ 11-24)', '포털 화면만 갱신(매뉴얼 개정 없음) — 카드 판 45 · 46 · 50 · 51 → Ver 6.1 · 근거표 건축법 · 시행령 2026-11-12 시행본 · 포털 Pretendard SRI 등(포털 README · sw.js 머리 주석)'],
  [f'Ver 1.0.14 · 매뉴얼 Ver-1.1 ({DATE11})', f'계산서 {len(TOOLS)}종 — 토목 52 N값 지내력 환산 추가(Ver 1.0.12 등재 · Ver 1.0.13 카드 Ver 1.1) · 0장 · 1분 따라하기 · 3-5 · 4-2 · 용어 갱신 · 화면 캡처 14장 재촬영 · PDF 다시 만듦'],
