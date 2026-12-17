@@ -18,6 +18,10 @@
 - 배포 경로: https://manminkim-eng.github.io/struct-civil-portal/
 - 구성: index.html · manifest.json · sw.js(캐시 접두어 manmin-sc-portal-) · icons/ · assets/fonts/(로컬 폴백) · _tools/ · manual/
 
+## v1.0.27 (2026-12-17) — 앱 설치 안내가 열 때마다 다시 뜨던 문제 정정
+
+- 앱 설치 안내를 한 번 닫으면 같은 브라우저의 모든 MANMIN 도구에서 30일 동안 자동으로 띄우지 않음 · 다른 도구에서 링크로 넘어온 때도 띄우지 않음(공통 원본 MM-INSTALL v1.0) · 카드 내용 변경 없음.
+
 ## v1.0.26 (2026-11-28) — 웹 코드 보호 3단계(빌드 배포)
 
 - 저장소에는 빌드 산출물만 올린다: Z: 정본을 `69.개발자료[빌드공통]\버전s-1.0\manmin-build-v1.0\build.mjs`로 빌드한 `struct-civil-portal-v1.0.26-dist`. 고칠 때는 Z: 원본을 고치고 다시 빌드한다.
