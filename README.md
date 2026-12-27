@@ -18,6 +18,10 @@
 - 배포 경로: https://manminkim-eng.github.io/struct-civil-portal/
 - 구성: index.html · manifest.json · sw.js(캐시 접두어 manmin-sc-portal-) · icons/ · assets/fonts/(로컬 폴백) · _tools/ · manual/
 
+## v1.0.30 (2026-12-27) — 로컬 대체 글꼴 보정
+
+- 로컬 대체 글꼴(Noto Sans KR Local)은 Pretendard 가 열리면 더 이상 내려받지 않는다. 오프라인 · CDN 차단 때는 그대로 대체한다. 계산 · 법령 글 변경 없음.
+
 ## v1.0.29 (2026-12-26) — 인쇄 글꼴 보정(MM-FONT 인쇄 보충 PRINT v1.0)
 
 - 글꼴 통일 뒤 Pretendard 가 화면에만 정의돼, Pretendard 가 설치되지 않은 PC에서 인쇄하면 글꼴이 바뀌던 것을 바로잡았다 — 인쇄 때도 화면과 같은 Pretendard.
