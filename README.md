@@ -18,6 +18,12 @@
 - 배포 경로: https://manminkim-eng.github.io/struct-civil-portal/
 - 구성: index.html · manifest.json · sw.js(캐시 접두어 manmin-sc-portal-) · icons/ · assets/fonts/(로컬 폴백) · _tools/ · manual/
 
+## v1.0.31 (2026-12-27) — 토목 59 가설흙막이 구조계산서 등재
+
+- 카드 C · 59 「가설흙막이 구조계산서」(Temporary-Earth-Retaining, Ver 6.1) 추가 — 계산서 6종(구조 2 · 토목 4).
+- 근거 표 4행 추가: 건축법 시행규칙 제26조 · 별표 7, 건설기술 진흥법 제48조, 같은 법 시행령 제101조의2, KDS · KCS 21 30 00(2026-12-27 대조).
+- 생성기(`_tools/build_portal.py`)가 MM-FONT · MM-FONT-PRINT · MM-INSTALL 구간과 바닥글 「무단 복제 · 재배포 금지」를 보존하도록 보강 — 1.0.30 배포본과 생성 결과 글자 동일 확인 뒤 59 추가.
+
 ## v1.0.30 (2026-12-27) — 로컬 대체 글꼴 보정
 
 - 로컬 대체 글꼴(Noto Sans KR Local)은 Pretendard 가 열리면 더 이상 내려받지 않는다. 오프라인 · CDN 차단 때는 그대로 대체한다. 계산 · 법령 글 변경 없음.
