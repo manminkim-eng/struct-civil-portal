@@ -18,6 +18,11 @@
 - 배포 경로: https://manminkim-eng.github.io/struct-civil-portal/
 - 구성: index.html · manifest.json · sw.js(캐시 접두어 manmin-sc-portal-) · icons/ · assets/fonts/(로컬 폴백) · _tools/ · manual/
 
+## v1.0.32 (2026-12-27) — 근거표 법령 번호 삭제 · 매뉴얼 Ver-1.3
+
+- 근거 표 건축법 · 건축법 시행령 행의 「법률 제○호」 · 「대통령령 제○호」 표기를 지우고 시행일 · 대조일만 남김(MANMIN 공통지침 — 법률 번호 · 공포일 미표기). 조문 · 시행일 · 적용 도구 변경 없음.
+- 사용자 매뉴얼 Ver-1.3 — 계산서 6종(토목 59 가설흙막이) · 근거 10행 반영, 화면 재촬영, PDF `manual/구조토목통합포털_사용자매뉴얼_Ver-1.3.pdf`.
+
 ## v1.0.31 (2026-12-27) — 토목 59 가설흙막이 구조계산서 등재
 
 - 카드 C · 59 「가설흙막이 구조계산서」(Temporary-Earth-Retaining, Ver 6.1) 추가 — 계산서 6종(구조 2 · 토목 4).
