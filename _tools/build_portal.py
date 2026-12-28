@@ -19,22 +19,22 @@ GROUPS = [
 
 # no, group, name, en, repo, ver, accent, desc(정성 서술 — 수치 기재 금지), basis(근거 칩)
 TOOLS = [
-    ("45", "struct", "내진설계 의무대상 판정", "Seismic Evaluation", "Seismic-Evaluation", "6.1.3", "#a78bfa",
+    ("45", "struct", "내진설계 의무대상 판정", "Seismic Evaluation", "Seismic-Evaluation", "6.1.15", "#a78bfa",
      "허가 신청일 시점의 법령 연혁에 따라 구조 안전 · 내진설계 확인 대상과 내진등급을 판별합니다.",
      ["건축법 제48조 · 제48조의2", "시행령 제32조", "구조기준 규칙 제56조 · 별표 11 · 12", "KDS 41 17 00"]),
-    ("46", "struct", "건축물 설계하중", "Design Load", "architectural-structure", "6.1.4", "#a78bfa",
+    ("46", "struct", "건축물 설계하중", "Design Load", "architectural-structure", "6.1.17", "#a78bfa",
      "고정 · 활 · 적설 · 풍 · 지진하중과 강도설계법 하중조합을 산정합니다.",
      ["KDS 41 12 00", "KDS 41 17 00", "KDS 17 10 00"]),
-    ("50", "civil", "단지 우수 · 오수 배관", "Site Drainage Piping", "civil-engineering-piping", "6.1.4", "#2dd4bf",
+    ("50", "civil", "단지 우수 · 오수 배관", "Site Drainage Piping", "civil-engineering-piping", "6.1.19", "#2dd4bf",
      "합리식 우수량과 계획 오수량으로 관경을 정하고 Manning 공식으로 유속을 검토합니다.",
      ["KDS 61 40 00", "KDS 61 10 00"]),
-    ("51", "civil", "옹벽 안전성 검토", "Retaining Wall", "tomog-ongbyeog", "6.1.19", "#2dd4bf",
+    ("51", "civil", "옹벽 안전성 검토", "Retaining Wall", "tomog-ongbyeog", "6.1.20", "#2dd4bf",
      "콘크리트 · 앵커 · 보강토 · 돌(블록)쌓기 옹벽의 활동 · 전도 · 지지력과 앵커 · 보강재를 검토합니다.",
      ["KDS 11 80 05", "KDS 11 60 00", "KDS 11 80 10 · 11 80 25", "건축법 시행규칙 제25조 · 별표 6", "KDS 11 70 05", "시설물안전법 시행령 별표 1 제8호"]),
-    ("52", "civil", "N값 지내력 환산", "Soil Bearing Capacity", "Soil-Bearing-Capacity", "6.1.0", "#2dd4bf",
+    ("52", "civil", "N값 지내력 환산", "Soil Bearing Capacity", "Soil-Bearing-Capacity", "6.1.18", "#2dd4bf",
      "표준관입시험 N값을 보정 · 환산해 얕은기초의 허용지지력(지내력)을 추정하고, 입증자료가 없을 때의 추정 지지력 상한과 대조합니다.",
      ["KDS 41 19 00 4.2.2 · 표 4.2-1", "KDS 11 50 05", "KDS 11 30 05"]),
-    ("59", "civil", "가설흙막이 구조계산서", "Temporary Earth Retaining", "Temporary-Earth-Retaining", "6.1.2", "#2dd4bf",
+    ("59", "civil", "가설흙막이 구조계산서", "Temporary Earth Retaining", "Temporary-Earth-Retaining", "6.1.3", "#2dd4bf",
      "엄지말뚝과 흙막이 판, 버팀보 · 지반앵커 지지의 토압 · 근입 · 부재 · 히빙 · 보일링을 검토하고 A4 구조계산서를 만듭니다.",
      ["KDS 21 30 00", "KCS 21 30 00", "건축법 시행규칙 제26조 · 별표 7", "건설기술 진흥법 시행령 제101조의2"]),
 ]
